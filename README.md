@@ -9,12 +9,12 @@ classifiers stay reliable on data they were not trained on.
 **Background:** about a decade in the technology industry, in software
 development, systems analysis and project management
 
-**Open research records** (Aldaw Hussien and Bassam Alkindy, Zenodo, 2026)
+**Projects**
 
-- [Review Record and Computational Checks: Arabic Depression Detection from Social Media Text (v1.1)](https://zenodo.org/records/24916885):
-  the register of 2,387 unique records, the search counts and the script that recomputes the selection flow
-- [Review protocol as applied (retrospective)](https://zenodo.org/records/24835573):
-  the review questions, eligibility criteria, search log and screening procedure
+- [arabic-text-audit](https://github.com/aldaw-hussien/arabic-text-audit):
+  a Python tool that cleans Arabic text and finds repeated or nearly repeated texts
+- [arabic-depression-review-record](https://github.com/aldaw-hussien/arabic-depression-review-record):
+  the register, search counts and checks behind a critical review of Arabic depression detection (with Bassam Alkindy)
 
 **Contact:** aldaw@uomustansiriyah.edu.iq
 
